@@ -1,15 +1,15 @@
-# Hi, I'm Diorges González 👋
+# Hi, I'm Diorges González
 
 I'm a **full-stack web developer** focused on building modern web applications and REST APIs.  
 I'm a self-taught student, learning through online bootcamps and hands-on projects.
 
 ## About me
 
-- 💻 I build responsive frontends with **React**, **Next.js**, **JavaScript** and **TypeScript**.
-- ⚙️ I develop **REST APIs** and backend services with **Python**, **Django** and **Django REST Framework**.
-- 🗄️ I work with **PostgreSQL** and style interfaces with **Tailwind CSS**.
-- 🌱 I'm constantly learning and improving my full-stack skills through real projects.
-- 🚀 I'm interested in clean code, modern web technologies and solving real-world problems.
+- I build responsive frontends with **React**, **Next.js**, **JavaScript** and **TypeScript**.
+- I develop **REST APIs** and backend services with **Python**, **Django** and **Django REST Framework**.
+- I work with **PostgreSQL** and style interfaces with **Tailwind CSS**.
+- I'm constantly learning and improving my full-stack skills through real projects.
+- I'm interested in clean code, modern web technologies and solving real-world problems.
 
 ## Tech Stack
 
@@ -32,6 +32,6 @@ I'm a self-taught student, learning through online bootcamps and hands-on projec
 
 ## Contact
 
-- 📧 Email: [diorgedaniel.gonzalez@gmail.com](mailto:diorgedaniel.gonzalez@gmail.com)
-- 💼 LinkedIn: [Diorges Daniel González Castro](https://www.linkedin.com/in/diorges-daniel-gonzalez-castro-a04b92257)
-- 🐙 GitHub: [@DenLion09](https://github.com/DenLion09)
+- Email: [diorgedaniel.gonzalez@gmail.com](mailto:diorgedaniel.gonzalez@gmail.com)
+- LinkedIn: [Diorges Daniel González Castro](https://www.linkedin.com/in/diorges-daniel-gonzalez-castro-a04b92257)
+- GitHub: [@DenLion09](https://github.com/DenLion09)
