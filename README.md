@@ -33,4 +33,5 @@ I'm a self-taught student, learning through online bootcamps and hands-on projec
 ## Contact
 
 - 📧 Email: [diorgedaniel.gonzalez@gmail.com](mailto:diorgedaniel.gonzalez@gmail.com)
+- 💼 LinkedIn: [Diorges Daniel González Castro](https://www.linkedin.com/in/diorges-daniel-gonzalez-castro-a04b92257)
 - 🐙 GitHub: [@DenLion09](https://github.com/DenLion09)
