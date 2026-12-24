@@ -26,7 +26,7 @@ I'm a self-taught student, learning through online bootcamps and hands-on projec
 ## Featured Projects
 
 - **[PedrocarrClon](https://github.com/DenLion09/PedrocarrClon)** — Admin panel for a private national bus agency in Cuba. Built with **Django REST Framework**, **PostgreSQL**, **React**, **TypeScript** and **Tailwind CSS**.
-- **[task-manager](https://github.com/DenLion09/task-manager)** — Responsive task management app built with **React**, **Vite** and **JSON Server**.
+- **[portfolio](https://github.com/DenLion09/portfolio)** — Personal portfolio website built with **Next.js**, **React** and **Tailwind CSS**, deployed on GitHub Pages.
 
 ## Contact
 
